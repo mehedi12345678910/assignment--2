@@ -1,18 +1,4 @@
 
-# Hi, I'm Navid! 👋
-
-
-## 🚀 About Me
-I'm a frontend developer...
-
-
-## 🛠 Skills
-Javascript, HTML, CSS,React...
-
-
-# Customer Services Zone
-
-Here discuss about some question based on my this project and try to answer it properly
 
 
 ## FAQ
